@@ -95,8 +95,16 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on CustomerRouter<br>
+<img width="1462" height="853" alt="image" src="https://github.com/user-attachments/assets/1af01ffa-09c0-4e8f-af93-9d37cd209dd4" />
+
 •	show ip route<br>
+<img width="1452" height="848" alt="image" src="https://github.com/user-attachments/assets/152cba88-7f69-4baa-ab9e-6bed3e63253e" />
+
 •	Successful pings: PC-A → PC-B, PC-A → ISP Server<br>
+
+<img width="1918" height="1132" alt="image" src="https://github.com/user-attachments/assets/980f7cea-f139-448e-80cf-23a3f36d00f9" />
+<img width="1918" height="1127" alt="image" src="https://github.com/user-attachments/assets/9a0a0247-ac4f-4098-943a-fef565b5f285" />
+
 ________________________________________<br>
 # Result
 The IPv4 subnetting scheme was successfully designed and implemented. Router, switches, and PCs were configured with correct addressing. Connectivity within LANs, across subnets, and to ISP devices was verified using ping and show commands.<br>
